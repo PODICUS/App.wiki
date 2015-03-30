@@ -7,7 +7,8 @@ Here is the documentation about the structure of our MongoDB.
     name: "HEIG-VD",
     projects: [{
         name: "BitCoin Minner",
-        description: "Show your support!\nGive us money by minning BitCoins!"
+        description: "Show your support!\nGive us money by minning BitCoins!",
+        hidden: false
     }]
 }
 ```
