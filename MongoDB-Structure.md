@@ -19,6 +19,7 @@ Here is the documentation about the structure of our MongoDB.
 
 ``` js
 {
+    _id: "aa85cf2837fca58295ac5f64",
     file: /* CollectionFS ref */,
     'project-id': "55158a82a64a921c65cf9558",
     'initial-range': [0, 500, 100], // [from, to, step]
@@ -29,6 +30,7 @@ Here is the documentation about the structure of our MongoDB.
 
 ``` js
 {
+    _id: "2955cfcac5faa82837fa5864",
     'project-id': "55158a82a64a921c65cf9558",
     data: [ /* What you want */ ]
 }
