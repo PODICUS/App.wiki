@@ -4,8 +4,10 @@ Here is the documentation about the structure of our MongoDB.
 
 ``` js
 {
+    _id: "af85cf921ca6a95ac5ee5864",
     name: "HEIG-VD",
     projects: [{
+        _id: "55158a82a64a921c65cf9558",
         name: "BitCoin Minner",
         description: "Show your support!\nGive us money by minning BitCoins!",
         hidden: false
