@@ -1,5 +1,7 @@
 Here is the documentation about the structure of our MongoDB.
 
+**Deprecated. Please refer to simple schemas.**
+
 ## Organisations
 
 ``` js
