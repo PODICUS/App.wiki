@@ -1,6 +1,5 @@
 Tasks
------
-
+=====
 
 Semaine           | Tasks (Website) | Tasks (Shaders)
 ------------------|-----------------|----------------
@@ -14,6 +13,8 @@ Semaine           | Tasks (Website) | Tasks (Shaders)
 [15](#semaine-15) | [Outils d'administrations (tous les droits sur le site web)](#semaine-15) | [Coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.) bis](#semaine-15)
 [16](#semaine-16) | [Finir tous les nice-to-have](#semaine-16) | [Finir tous les nice-to-have](#semaine-16)
 
+Détails
+=======
 
 Semaine 8
 ---------
