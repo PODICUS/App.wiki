@@ -19,7 +19,7 @@ Détails
 Semaine 8
 ---------
 
-TODO
+Done
 
 Semaine 9
 ---------
