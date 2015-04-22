@@ -18,8 +18,7 @@ Détails
 
 Semaine 8
 ---------
-
-Done
+DONE
 
 Semaine 9
 ---------
