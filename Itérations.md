@@ -65,7 +65,7 @@ Itération 2
 -----------
 ### Objectifs
 
-- Upload de Shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calculs sur leur machine et créer un protocole de communication Shaders ↔ Serveur.
+- Upload de Shaders sur les projets, les Peers doivent pouvoir cliquer sur un bouton lançant les calculs sur leur machine et créer un protocole de communication Shaders ↔ Serveur.
 
 - Développement des fonctionnalités
 	- Protocole de communication: réalisé en entier qui pourra être amélioré dans des itérations ultérieures
@@ -82,7 +82,7 @@ Sacha & Fabien
  - Création de la GUI côté client
  
 Henrik & Leonard
-  - Protocol de communication
+  - Protocole de communication
 
 
 Itération 3
