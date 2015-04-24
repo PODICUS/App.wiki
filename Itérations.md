@@ -108,13 +108,15 @@ Itération 6
 Intégration du système de compte et droits sur les pages	 ainsi que coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
-	a. Gestion (Spécification/Conception/Rédaction/..)
-    		- Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc. (partie 1)
-	b. Développement de l'infrastructure  
-    		- Créer les nouvelles entrées dans la base de donnée
-	c. Développement des fonctionnalités
-    		- Possibilité de voir les comptes utilisateurs, modifier leurs droits
 
+ a. Gestion (Spécification/Conception/Rédaction/..)
+     - Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc. (partie 1)
+
+ b. Développement de l'infrastructure  
+     - Créer les nouvelles entrées dans la base de donnée
+
+ c. Développement des fonctionnalités
+     - Possibilité de voir les comptes utilisateurs, modifier leurs droits
 
 #### Durée
 Une semaine pour la partie web, deux semaines pour les shaders
@@ -137,12 +139,15 @@ Itération 7
 Outils d'administrations (tous les droits sur le site web) et coder des modèles de Shaders réutilisables et paramétriques (bis)
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
-	a. Gestion (Spécification/Conception/Rédaction/..)
-    		- Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
-	b. Développement de l'infrastructure  
-    		- Créer une nouvelle vue pour afficher l'administration
-	c. Développement des fonctionnalités
-    		- Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
+
+ 	a. Gestion (Spécification/Conception/Rédaction/..)
+        		- Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
+
+ 	b. Développement de l'infrastructure  
+        		- Créer une nouvelle vue pour afficher l'administration
+
+ 	c. Développement des fonctionnalités
+        		- Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
 
 
 #### Durée
