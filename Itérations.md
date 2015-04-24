@@ -3,14 +3,14 @@ Tasks
 
 Semaine           | Tasks (Website) | Tasks (Shaders)
 ------------------|-----------------|----------------
-[9](#itération-1)   | [Créer et gérer des organisations, créer et gérer des projets](#semaine-9) | [Faire un Shader minimal qui marche et qui renvoie des données](#semaine-9)
-[10](#semaine-10) | [Upload de Shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calcules sur leur machine.](#semaine-10) | [Créer un protocole de communication Shaders <-> Serveur](#semaine-10)
-[11](#semaine-11) | [Les peers doivent renvoyer les résultats au serveur](#semaine-11) | [Coder un Shader de Benchmarking](#semaine-11)
-[12](#semaine-12) | [Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet](#semaine-12) | [Faire un Shader qui exécute une simulation de Monte-Carlo. Convertir des floats depuis IEEE 754 vers des pixels en RGBA.](#semaine-12)
-[13](#semaine-13) | [Système d'entrée de paramètre pour chaque projet](#semaine-13) | [Faire un scheduler afin de répartir le travail entre chaque peer](#semaine-13)
-[14](#semaine-14) | [Intergration du système de compte et droits sur les pages](#semaine-14) | [Coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)](#semaine-14)
-[15](#semaine-15) | [Outils d'administrations (tous les droits sur le site web)](#semaine-15) | [Coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.) bis](#semaine-15)
-[16](#semaine-16) | [Finir tous les nice-to-have](#semaine-16) | [Finir tous les nice-to-have](#semaine-16)
+[1 (9)](#itération-1)   | [Créer et gérer des organisations, créer et gérer des projets](#itération-1) | [Faire un Shader minimal qui marche et qui renvoie des données](#itération-1)
+[2 (10)](#itération-2) | [Upload de Shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calcules sur leur machine.](#itération-2) | [Créer un protocole de communication Shaders <-> Serveur](#itération-2)
+[3 (11)](#itération-3) | [Les peers doivent renvoyer les résultats au serveur](#itération-3) | [Coder un Shader de Benchmarking](#itération-3)
+[4 (12)](#itération-4) | [Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet](#itération-4) | [Faire un Shader qui exécute une simulation de Monte-Carlo. Convertir des floats depuis IEEE 754 vers des pixels en RGBA.](#itération-4)
+[5 (13)](#itération-5) | [Système d'entrée de paramètre pour chaque projet](#itération-5) | [Faire un scheduler afin de répartir le travail entre chaque peer](#itération-5)
+[6 (14)](#itération-6) | [Intergration du système de compte et droits sur les pages](#itération-6) | [Coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)](#itération-6)
+[7 (15)](#itération-7) | [Outils d'administrations (tous les droits sur le site web)](#itération-7) | [Coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.) bis](#itération-7)
+[8 (16)](#itération-8) | [Présentation](#itération-8) | [Présentation](#itération-8)
 
 Détails
 =======
@@ -19,42 +19,42 @@ Itération 1
 -----------
 DONE
 
-Semaine 9
----------
+Itération 2
+-----------
 
 TODO
 
-Semaine 10
-----------
+Itération 3
+------------
 
 TODO
 
-Semaine 11
-----------
+Itération 4
+------------
 
 TODO
 
-Semaine 12
-----------
+Itération 5
+------------
 
 TODO
 
-Semaine 13
-----------
+Itération 6
+------------
 
 TODO
 
-Semaine 14
-----------
+Itération 7
+------------
 
 TODO
 
-Semaine 15
-----------
+Itération 8
+------------
 
 TODO
 
-Semaine 16
-----------
+Itération 9
+------------
 
 TODO
