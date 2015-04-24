@@ -19,10 +19,10 @@ Itération 1
 -----------
 ### Objectifs
 
-- Objectif général (résumé) en une phrase
+- Objectif général (résumé) en une phrase\n
 Faire un Shader minimal qui marche et qui renvoie des données, Coder un Shader de Benchmarking
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
-	a. Gestion (Spécification/Conception/Rédaction/..) 
+	a. Gestion (Spécification/Conception/Rédaction/..) \n
 Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
 	b. Développement de l'infrastructure
 	c. Développement des fonctionnalités//Fonctionnalités web
