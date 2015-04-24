@@ -21,8 +21,27 @@ DONE
 
 Itération 2
 -----------
+# Objectifs
 
-TODO
+- Upload de Shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calculs sur leur machine et créer un protocole de communication Shaders ↔ Serveur.
+
+- Développement des fonctionnalités
+	- Protocole de communication: réalisé en entier qui pourra être amélioré dans des itérations ultérieures
+
+### Durée
+Une semaine
+
+### Dates de début et de fin
+
+### Partage du travail entre les membres du groupe
+
+Sacha & Fabien
+ - Upload des shaders sur les projets
+ - Création de la GUI côté client
+ 
+ Henrik & Leonard
+  - Protocol de communication
+
 
 Itération 3
 ------------
