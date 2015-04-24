@@ -189,13 +189,3 @@ Une semaine
 Sacha & Fabien: Création de l'interface admin
 Henrik: Création du shader de minage bitcoin
 Leonard: Création du shader monte carlo
-
-
-Itération 8
------------
-
-
-Itération 9
-------------
-
-TODO
