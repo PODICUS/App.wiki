@@ -15,8 +15,8 @@ Semaine           | Tasks (Website) | Tasks (Shaders)
 Détails
 =======
 
-Semaine 8
----------
+Itération 1
+-----------
 DONE
 
 Semaine 9
