@@ -21,17 +21,17 @@ Itération 1
 
 - Objectif général (résumé) en une phrase  
 Faire un Shader minimal qui marche et qui renvoie des données, Coder un Shader de Benchmarking
-- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
-	a. Gestion (Spécification/Conception/Rédaction/..) \n
-Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
-	b. Développement de l'infrastructure
-	c. Développement des fonctionnalités//Fonctionnalités web
-		1. Les décrire en faisant référence aux cas d’utilisation
-		2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
-			- Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):
-	a. Dire alors quelles étapes sont développées
-    b. Dire ce que l’on pourra voir & faire
-		3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)
+- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
+	a. Gestion (Spécification/Conception/Rédaction/..)  
+Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.  
+	b. Développement de l'infrastructure  
+	c. Développement des fonctionnalités//Fonctionnalités web  
+		1. Les décrire en faisant référence aux cas d’utilisation  
+		2. Dire si le cas d’utilisation est réalisé en entier ou partiellement  
+			- Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):  
+	a. Dire alors quelles étapes sont développées  
+    b. Dire ce que l’on pourra voir & faire  
+		3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)  
 
 
 #### Durée
