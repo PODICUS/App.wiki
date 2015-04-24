@@ -1,7 +1,7 @@
 Tasks
 =====
 
-Semaine           | Tasks (Website) | Tasks (Shaders)
+Itération           | Tasks (Website) | Tasks (Shaders)
 ------------------|-----------------|----------------
 [1 (9)](#itération-1)   | [Créer et gérer des organisations, créer et gérer des projets](#itération-1) | [Faire un Shader minimal qui marche et qui renvoie des données](#itération-1)
 [2 (10)](#itération-2) | [Upload de Shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calcules sur leur machine.](#itération-2) | [Créer un protocole de communication Shaders <-> Serveur](#itération-2)
