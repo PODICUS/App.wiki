@@ -96,7 +96,23 @@ TODO
 Itération 5
 ------------
 
-TODO
+### Objectifs
+
+Système d'entrée de paramètre pour chaque projet, faire un scheduler afin de répartir le travail entre chaque peer.
+ - Gestion (Spécification/Conception/Rédaction/..)
+ - Développement de l'infrastructure  
+     - Création d'une collection destinée à l'enregistrement des paramètres des projets.
+
+ - Développement des fonctionnalités  
+     - Mise en place d'un formulaire complexe afin de permettre à l'utilisateur d'entrer des séries de paramètres. Ce formulaire doit permettre un maximum de souplesse dans le but de supporter un nombre maximum de cas d'utilisation des shaders. Ces différents paramètres seront ensuite entrer dans la base de données et envoyées au peer en même temps que le shader associé.
+     - Mise en place d'un scheduler permettant de répartir les calculs à effectuer entre les différents peers. Ce scheduler doit gérer une file d'attente de tâches à effectuer pour chaque projet, puis les répartir au mieux (selon la puissance des peers, si possible). Si une tâche ne peut pas être effectuée entièrement par un peer (déconnexion, crash, etc.), la tâche est alors remise dans la file du scheduler.
+
+#### Durée
+Une semaine
+
+#### Dates de début et de fin
+
+#### Partage du travail entre les membres du groupe
 
 
 Itération 6
