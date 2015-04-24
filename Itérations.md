@@ -111,7 +111,31 @@ TODO
 Itération 8
 ------------
 
-TODO
+
+### Objectifs
+
+- Objectif général (résumé) en une phrase  
+Outils d'administrations (tous les droits sur le site web) et coder des modèles de Shaders réutilisables et paramétriques (bis)
+
+- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
+	a. Gestion (Spécification/Conception/Rédaction/..)
+		- Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
+	b. Développement de l'infrastructure  
+		- Créer une nouvelle vue pour afficher l'administration
+	c. Développement des fonctionnalités
+		- Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
+
+
+#### Durée
+Une semaine
+
+#### Dates de début et de fin
+
+#### Partage du travail entre les membres du groupe
+Sacha & Fabien: Création de l'interface admin
+Henrik: Création du shader de minage bitcoin
+Leonard: Création du shader monte carlo
+
 
 Itération 9
 ------------
