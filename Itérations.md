@@ -39,7 +39,7 @@ Sacha & Fabien
  - Upload des shaders sur les projets
  - Création de la GUI côté client
  
- Henrik & Leonard
+Henrik & Leonard
   - Protocol de communication
 
 
