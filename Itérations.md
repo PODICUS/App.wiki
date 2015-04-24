@@ -19,36 +19,41 @@ Itération 1
 -----------
 ### Objectifs
 
-- Objectif général (résumé) en une phrase  
-Créer un Shader minimal qui fonctionne et renvoie des données, coder un shader de benchmarking.
-- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
-	a. Gestion (Spécification/Conception/Rédaction/..)  
-Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.  
-	b. Développement de l'infrastructure  
-	c. Développement des fonctionnalités//Fonctionnalités web  
-		1. Les décrire en faisant référence aux cas d’utilisation  
-		2. Dire si le cas d’utilisation est réalisé en entier ou partiellement  
-			- Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):  
-	a. Dire alors quelles étapes sont développées  
-    b. Dire ce que l’on pourra voir et faire  
-		3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)  
+- Objectif général (résumé) en une phrase
+Faire un Shader minimal qui marche et qui renvoie des données, Coder un Shader de Benchmarking
+- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
+
+	a. Gestion (Spécification/Conception/Rédaction/..)
+  - Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
+
+b. Développement de l'infrastructure
+
+c. Développement des fonctionnalités//Fonctionnalités web
+  1. Les décrire en faisant référence aux cas d’utilisation
+  		2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
+    * Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):
+
+a. Dire alors quelles étapes sont développées
+
+				b. Dire ce que l’on pourra voir & faire
+		  3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)
 
 
-#### Durée
+### Durée
 (en nombre de semaines, normalement une semaine)
 
-#### Dates de début et de fin
+### Dates de début et de fin
 Une itération commence normalement le jour du labo.
 
 Partage du travail entre les membres du groupe
 Indiquer les responsabilités de chacun si ces dernières ont été planifiées à l’avance
 
-#### Effort escompté
+### Effort escompté
 1. Effort total (cumul des heures de travail pour l’ensemble des membres du groupe)
-	 - En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.
+	- En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.
 2. Si le travail a été partagé entre les différents membres du groupe, indiqué l’effort escompté pour chacun des membres du groupe
 
-#### Bilan d’une itération
+### Bilan d’une itération
 
 - Degré d'avancement dans la mise en œuvre des objectifs prévus pour cette itération
 - Révision de(s) itération(s) suivante(s)
@@ -63,30 +68,96 @@ Itération 2
 -----------
 ### Objectifs
 
-- Upload de Shaders sur les projets, les Peers doivent pouvoir cliquer sur un bouton lançant les calculs sur leur machine et créer un protocole de communication Shaders ↔ Serveur.
+- Objectif général (résumé) en une phrase
+  Créer un protocole de communication Shaders ↔ Serveur
+- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
 
-- Développement des fonctionnalités  
-	- Protocole de communication: réalisé en entier qui pourra être amélioré dans des itérations ultérieures
+	a. Gestion (Spécification/Conception/Rédaction/..)
+  	Les shaders exécutés sur les machines des clients doivent retourner des résultats au serveur. Le but côté shaders de cette itération est de mettre en place un protocole de communication qui pourra ensuite permettre au serveur d'interpréter les résultats et aux organisations/utilisateur de les télécharger.
+	b. Développement de l'infrastructure
+	c. Développement des fonctionnalités
+		  1. Les décrire en faisant référence aux cas d’utilisation
+		  2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
+    			- Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):
+				a. Dire alors quelles étapes sont développées
+				b. Dire ce que l’on pourra voir & faire
+  		3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)
+
+		Le protocole pourra être adapté en fonction du développement des autres fonctionnalités.
+
 
 #### Durée
-Une semaine
+(en nombre de semaines, normalement une semaine)
+1
 
 #### Dates de début et de fin
+Une itération commence normalement le jour du labo.
+07/05 - 13/05
+Partage du travail entre les membres du groupe
+Indiquer les responsabilités de chacun si ces dernières ont été planifiées à l’avance
+Leonard, Henrik - Protocole shader <-> server
+Fabien, Sacha - ??
 
-#### Partage du travail entre les membres du groupe
+#### Effort escompté
+1. Effort total (cumul des heures de travail pour l’ensemble des membres du groupe)
+	- En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.
+2. Si le travail a été partagé entre les différents membres du groupe, indiqué l’effort escompté pour chacun des membres du groupe
 
-Sacha & Fabien
- - Upload des shaders sur les projets
- - Création de la GUI côté client
- 
-Henrik & Leonard
-  - Protocole de communication
+#### Bilan d’une itération
 
+- Degré d'avancement dans la mise en œuvre des objectifs prévus pour cette itération
+- Révision de(s) itération(s) suivante(s)
+	- Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)
+	- Apporter des précisions éventuelles
+- Autocritique éventuelle, ce qui aurait pu être amélioré (du point de vue de la gestion de projet)
+- Par collaborateur (partie personnelle, rédigée par chacun des collaborateurs)
+	- Description du travail accompli, difficultés rencontrées, autocritique éventuelle
+	- Effort effectué et effort prévu (à commenter)
 
 Itération 3
 ------------
 
-TODO
+### Objectif
+- Objectif général (résumé) en une phrase  
+Côté Shaders: Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet  
+- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
+  	a. Gestion (Spécification/Conception/Rédaction/..)  
+  	b. Développement de l'infrastructure  
+  	c. Développement des fonctionnalités  
+    		1. Les décrire en faisant référence aux cas d’utilisation  
+    		2. Dire si le cas d’utilisation est réalisé en entier ou partiellement  
+
+			- Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):  
+  				a. Dire alors quelles étapes sont développées  
+  				b. Dire ce que l’on pourra voir & faire  
+  				On pourra interpréter les résultats graphiques des shaders en différents types.   
+    		3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)  
+
+
+#### Durée  
+(en nombre de semaines, normalement une semaine)  
+
+#### Dates de début et de fin   
+Une itération commence normalement le jour du labo.  
+
+Partage du travail entre les membres du groupe  
+Indiquer les responsabilités de chacun si ces dernières ont été planifiées à l’avance  
+
+#### Effort escompté  
+1. Effort total (cumul des heures de travail pour l’ensemble des membres du groupe)  
+  	- En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.  
+2. Si le travail a été partagé entre les différents membres du groupe, indiqué l’effort escompté pour chacun des membres du groupe  
+
+#### Bilan d’une itération  
+
+- Degré d'avancement dans la mise en œuvre des objectifs prévus pour cette itération  
+- Révision de(s) itération(s) suivante(s)  
+	- Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)  
+	- Apporter des précisions éventuelles  
+- Autocritique éventuelle, ce qui aurait pu être amélioré (du point de vue de la gestion de projet)  
+- Par collaborateur (partie personnelle, rédigée par chacun des collaborateurs)  
+	- Description du travail accompli, difficultés rencontrées, autocritique éventuelle  
+	- Effort effectué et effort prévu (à commenter)
 
 Itération 4
 ------------
