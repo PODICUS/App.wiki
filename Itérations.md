@@ -136,12 +136,13 @@ Itération 6
 ### Objectifs
 
 - Objectif général (résumé) en une phrase  
-Intégration du système de compte et droits sur les pages	 ainsi que coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)
+Intégration du système de compte et droits sur les pages. Coder un shader calculant une fractale (probablement Mandelbrot).
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
 
  a. Gestion (Spécification/Conception/Rédaction/..)
-     - Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc. (partie 1)
+     - Créer des shaders réutilisables et permettant de tester les limites du système.
+     - Un shader calculant une fractale est intéressant dans la mesure où il permettra de tester la capacité du système à traiter une grande quantité de données. De plus il est intéressant d'avoir un résultat visuel.
 
  b. Développement de l'infrastructure  
      - Créer les nouvelles entrées dans la base de donnée
