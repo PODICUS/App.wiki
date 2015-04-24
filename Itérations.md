@@ -98,19 +98,38 @@ Itération 5
 
 TODO
 
+
 Itération 6
 ------------
 
-TODO
+### Objectifs
+
+- Objectif général (résumé) en une phrase  
+Intégration du système de compte et droits sur les pages	 ainsi que coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)
+
+- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
+	a. Gestion (Spécification/Conception/Rédaction/..)
+    		- Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc. (partie 1)
+	b. Développement de l'infrastructure  
+    		- Créer les nouvelles entrées dans la base de donnée
+	c. Développement des fonctionnalités
+    		- Possibilité de voir les comptes utilisateurs, modifier leurs droits
+
+
+#### Durée
+Une semaine pour la partie web, deux semaines pour les shaders
+
+#### Dates de début et de fin
+
+#### Partage du travail entre les membres du groupe
+Sacha: Création du modèle dans la base de donnée
+Fabien: Création de l'interface (basic) pour interfacer avec la base de donnée
+Henrik: Création du shader de minage bitcoin
+Leonard: Création du shader fractal
+
 
 Itération 7
 ------------
-
-TODO
-
-Itération 8
-------------
-
 
 ### Objectifs
 
@@ -119,11 +138,11 @@ Outils d'administrations (tous les droits sur le site web) et coder des modèles
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
 	a. Gestion (Spécification/Conception/Rédaction/..)
-		- Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
+    		- Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
 	b. Développement de l'infrastructure  
-		- Créer une nouvelle vue pour afficher l'administration
+    		- Créer une nouvelle vue pour afficher l'administration
 	c. Développement des fonctionnalités
-		- Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
+    		- Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
 
 
 #### Durée
@@ -135,6 +154,10 @@ Une semaine
 Sacha & Fabien: Création de l'interface admin
 Henrik: Création du shader de minage bitcoin
 Leonard: Création du shader monte carlo
+
+
+Itération 8
+-----------
 
 
 Itération 9
