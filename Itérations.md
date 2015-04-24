@@ -1,5 +1,5 @@
-Tasks
-=====
+Résumé
+======
 
 Itération           | Tasks (Website) | Tasks (Shaders)
 ------------------|-----------------|----------------
