@@ -98,7 +98,8 @@ Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet, f
  - Développement de l'infrastructure  
  - Développement des fonctionnalités  
      - Les résultats des calculs distribués doivent être présenté de la manière la plus pratique pour chaque organisation. Pour cela, les données seront affichées dans différents format, selon le choix de l'utilisateur. Les formats gérer seront en tout cas Json et XML. Ces données pourront aussi être téléchargées.
-     - La création d'un shader effectuant une simulation de Monte-Carlo est un très bonne exemple de calcul distribué. Ce shader nous permettra de tester en profondeur et d'améliorer l'entier de notre système.
+     - La création d'un shader effectuant une simulation de Monte-Carlo est un très bon exemple de calcul distribué. Ce shader nous permettra de tester en profondeur et d'améliorer l'entier de notre système.
+     - Les simulations de Monte-Carlo requièrent de pouvoir générer une grande quantité de nombres aléatoires, ce qui n'est pas directement possible en WebGL. Il va donc falloir implémenter un générateur de nombres aléatoires qui pourra aussi être réutilisé plus tard.
 
 #### Durée
 Une semaine
