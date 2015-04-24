@@ -168,7 +168,7 @@ Itération 7
 ### Objectifs
 
 - Objectif général (résumé) en une phrase  
-Outils d'administrations (tous les droits sur le site web) et coder des modèles de Shaders réutilisables et paramétriques (bis)
+Outils d'administrations (tous les droits sur le site web) et coder des modèles de Shaders réutilisables et paramétriques (bis). Création d'une API basique implémentant quelques fonctions nécessaires en WebGL.
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
 
