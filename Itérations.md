@@ -91,7 +91,21 @@ TODO
 Itération 4
 ------------
 
-TODO
+### Objectifs
+
+Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet, faire un scheduler afin de répartir le travail entre chaque peer. Coder un shader qui exécute une simulation de Monte-Carlo.
+ - Gestion (Spécification/Conception/Rédaction/..)
+ - Développement de l'infrastructure  
+ - Développement des fonctionnalités  
+     - Les résultats des calculs distribués doivent être présenté de la manière la plus pratique pour chaque organisation. Pour cela, les données seront affichées dans différents format, selon le choix de l'utilisateur. Les formats gérer seront en tout cas Json et XML. Ces données pourront aussi être téléchargées.
+     - La création d'un shader effectuant une simulation de Monte-Carlo est un très bonne exemple de calcul distribué. Ce shader nous permettra de tester en profondeur et d'améliorer l'entier de notre système.
+
+#### Durée
+Une semaine
+
+#### Dates de début et de fin
+
+#### Partage du travail entre les membres du groupe
 
 Itération 5
 ------------
