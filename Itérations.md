@@ -3,11 +3,11 @@ Résumé
 
 Itération           | Tasks (Website) | Tasks (Shaders)
 ------------------|-----------------|----------------
-[1 (9)](#itération-1)   | [Créer et gérer des organisations, créer et gérer des projets](#itération-1) | [Faire un Shader minimal qui marche et qui renvoie des données, Coder un Shader de Benchmarking](#itération-1)
+[1 (9)](#itération-1)   | [Créer et gérer des organisations, créer et gérer des projets](#itération-1) | [Créer un Shader minimal qui fonctionne et renvoie des données, Coder un Shader de Benchmarking](#itération-1)
 [2 (10)](#itération-2) | [Upload de Shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calculs sur leur machine.](#itération-2) | [Créer un protocole de communication Shaders&nbsp;&harr;&nbsp;Serveur](#itération-2)
 [3 (11)](#itération-3) | [Les peers doivent renvoyer les résultats au serveur](#itération-3) | [Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet](#itération-3)
-[4 (12)](#itération-4) | [Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet](#itération-4) | [Faire un Shader qui exécute une simulation de Monte-Carlo.](#itération-4)
-[5 (13)](#itération-5) | [Système d'entrée de paramètre pour chaque projet](#itération-5) | [Faire un scheduler afin de répartir le travail entre chaque peer](#itération-5)
+[4 (12)](#itération-4) | [Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet](#itération-4) | [Coder un Shader qui exécute une simulation de Monte-Carlo.](#itération-4)
+[5 (13)](#itération-5) | [Système d'entrée de paramètre pour chaque projet](#itération-5) | [Créer un scheduler afin de répartir le travail entre chaque peer](#itération-5)
 [6 (14)](#itération-6) | [Intergration du système de compte et droits sur les pages](#itération-6) | [Coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)](#itération-6)
 [7 (15)](#itération-7) | [Outils d'administrations (tous les droits sur le site web)](#itération-7) | [Coder des modèles de Shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.) bis](#itération-7)
 [8 (16)](#itération-8) | [Présentation](#itération-8) | [Présentation](#itération-8)
@@ -20,7 +20,7 @@ Itération 1
 ### Objectifs
 
 - Objectif général (résumé) en une phrase  
-Faire un Shader minimal qui marche et qui renvoie des données, Coder un Shader de Benchmarking
+Créer un Shader minimal qui fonctionne et renvoie des données, coder un shader de benchmarking.
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
 	a. Gestion (Spécification/Conception/Rédaction/..)  
 Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.  
@@ -30,7 +30,7 @@ Le shader tourne sur le processeur graphique du client et va stocker les résult
 		2. Dire si le cas d’utilisation est réalisé en entier ou partiellement  
 			- Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):  
 	a. Dire alors quelles étapes sont développées  
-    b. Dire ce que l’on pourra voir & faire  
+    b. Dire ce que l’on pourra voir et faire  
 		3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)  
 
 
@@ -98,7 +98,7 @@ Itération 5
 
 ### Objectifs
 
-Système d'entrée de paramètre pour chaque projet, faire un scheduler afin de répartir le travail entre chaque peer.
+Système d'entrée de paramètre pour chaque projet, coder un scheduler afin de répartir le travail entre chaque peer.
  - Gestion (Spécification/Conception/Rédaction/..)
  - Développement de l'infrastructure  
      - Création d'une collection destinée à l'enregistrement des paramètres des projets.
