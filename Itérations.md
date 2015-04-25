@@ -165,6 +165,9 @@ Du 20 mai au 27 mai 2015
 #### Partage du travail entre les membres du groupe
 
 
+#### Effort escompté  
+
+
 Itération 6
 ------------
 
@@ -196,6 +199,7 @@ Fabien: Création de l'interface (basic) pour interfacer avec la base de donnée
 Henrik: Création du shader de minage bitcoin
 Leonard: Création du shader fractal
 
+#### Effort escompté  
 
 Itération 7
 ------------
@@ -222,6 +226,9 @@ Une semaine
 Du 3 juin au 10 juin 2015
 
 #### Partage du travail entre les membres du groupe
-Sacha & Fabien: Création de l'interface admin
-Henrik: Création du shader de minage bitcoin
-Leonard: Création du shader monte carlo
+
+- Sacha & Fabien: Création de l'interface admin
+- Henrik: Création du shader de minage bitcoin
+- Leonard: Création du shader monte carlo
+
+#### Effort escompté  
