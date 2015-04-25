@@ -23,31 +23,14 @@ Itération 1
 - Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
 
 ### Durée
-(en nombre de semaines, normalement une semaine)
+
+Une semaine
 
 ### Dates de début et de fin
-Une itération commence normalement le jour du labo.
 
-Partage du travail entre les membres du groupe
-Indiquer les responsabilités de chacun si ces dernières ont été planifiées à l’avance
+Du 22 avril au 29 avril 2015
 
 ### Effort escompté
-1. Effort total (cumul des heures de travail pour l’ensemble des membres du groupe)
-  - En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.
-
-2. Si le travail a été partagé entre les différents membres du groupe, indiqué l’effort escompté pour chacun des membres du groupe
-
-### Bilan d’une itération
-
-- Degré d'avancement dans la mise en œuvre des objectifs prévus pour cette itération
-- Révision de(s) itération(s) suivante(s)
-	- Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)
-	- Apporter des précisions éventuelles
-- Autocritique éventuelle, ce qui aurait pu être amélioré (du point de vue de la gestion de projet)
-- Par collaborateur (partie personnelle, rédigée par chacun des collaborateurs)
-	- Description du travail accompli, difficultés rencontrées, autocritique éventuelle
-	- Effort effectué et effort prévu (à commenter)
-
 
 Itération 2
 -----------
@@ -104,8 +87,7 @@ Fabien, Sacha - ??
 - Par collaborateur (partie personnelle, rédigée par chacun des collaborateurs)
 	- Description du travail accompli, difficultés rencontrées, autocritique éventuelle
 	- Effort effectué et effort prévu (à commenter)
-
-
+  
 
 Itération 3
 ------------
