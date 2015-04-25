@@ -45,9 +45,9 @@ Léonard et Henrik: Réfléxion sur les possiblité de communication entre Javas
 
 ### Effort escompté
 
-Sacha: 7h
-Fabien: 5h
-Léonard et Henrik: 7h
+- Sacha: 8h
+- Fabien: 5h
+- Léonard et Henrik: 7h
 
 Itération 2
 -----------
@@ -70,8 +70,8 @@ Une semaine
 
 #### Partage du travail entre les membres du groupe
 
-Leonard, Henrik - Protocole shader <-> server
-Fabien, Sacha - ??
+- Leonard, Henrik - Protocole shader <-> server
+- Fabien, Sacha - ??
 
 #### Effort escompté
 
@@ -105,7 +105,7 @@ Une semaine
 
 #### Dates de début et de fin
 
-
+Du 6 mai au 13 mai 2015
 
 #### Effort escompté  
 
