@@ -21,11 +21,11 @@ Itération 1
 ### Objectifs
 
 
-- Objectif général (résumé) en une phrase  
+- Objectif général 
   - Faire un shader minimal qui marche et qui renvoie des données, Coder un shader de Benchmarking. 
   - Création/Gestion/Liste des organisations et projets
 
-- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
+- Objectifs détaillés
   - Le shader minimal effectue un simple algorithme et retourne la valeur dans une texture. Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
   - Un utilisateur doit pouvoir créer, gérer et lister des organisations ainsi que leurs projets. Pour ce faire, il disposera de différents formulaires HTML. Une fois ces formulaires validés, les données seront ajoutées à la base de données.
 
@@ -54,10 +54,10 @@ Itération 2
 
 ### Objectifs
 
-- Objectif général (résumé) en une phrase
+- Objectif général
   - Créer un protocole de communication shaders ↔ Serveur
 
-- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
+- Objectifs détaillés
   - Les shaders exécutés sur les machines des clients doivent retourner des résultats au serveur. Le but côté shaders de cette itération est de mettre en place un protocole de communication qui pourra ensuite permettre au serveur d'interpréter les résultats et aux organisations/utilisateur de les télécharger.
 
 #### Durée
@@ -94,12 +94,12 @@ Itération 3
 
 ### Objectif
 
-- Objectif général (résumé) en une phrase
+- Objectif général
 
   - Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet.
   - Les peers doivent renvoyer les résultats au serveur.
 
-- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
+- Objectifs détaillés
 
   - Le shader simple effectue un algorithme ayant des paramètres d'entrée donné en Javascript et retroune le résultat de cette opération au Javascript. Ce retour doit ce faire via une texture, donc le script doit pouvoir lire les valeurs de chaque pixel de l'image afin d'en retirer les informations nécessaire.
 
@@ -125,13 +125,17 @@ Itération 4
 
 ### Objectifs
 
-Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet, faire un scheduler afin de répartir le travail entre chaque peer. Coder un shader qui exécute une simulation de Monte-Carlo.
- - Gestion (Spécification/Conception/Rédaction/..)
- - Développement de l'infrastructure  
- - Développement des fonctionnalités  
-     - Les résultats des calculs distribués doivent être présenté de la manière la plus pratique pour chaque organisation. Pour cela, les données seront affichées dans différents format, selon le choix de l'utilisateur. Les formats gérer seront en tout cas Json et XML. Ces données pourront aussi être téléchargées.
-     - La création d'un shader effectuant une simulation de Monte-Carlo est un très bon exemple de calcul distribué. Ce shader nous permettra de tester en profondeur et d'améliorer l'entier de notre système.
-     - Les simulations de Monte-Carlo requièrent de pouvoir générer une grande quantité de nombres aléatoires, ce qui n'est pas directement possible en WebGL. Il va donc falloir implémenter un générateur de nombres aléatoires qui pourra aussi être réutilisé plus tard.
+
+- Objectif général
+
+  - Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet, faire un scheduler afin de répartir le travail entre chaque peer. Coder un shader qui exécute une simulation de Monte-Carlo.
+
+
+- Objectifs détaillés
+
+  - Les résultats des calculs distribués doivent être présenté de la manière la plus pratique pour chaque organisation. Pour cela, les données seront affichées dans différents format, selon le choix de l'utilisateur. Les formats gérer seront en tout cas Json et XML. Ces données pourront aussi être téléchargées.
+  - La création d'un shader effectuant une simulation de Monte-Carlo est un très bon exemple de calcul distribué. Ce shader nous permettra de tester en profondeur et d'améliorer l'entier de notre système.
+  - Les simulations de Monte-Carlo requièrent de pouvoir générer une grande quantité de nombres aléatoires, ce qui n'est pas directement possible en WebGL. Il va donc falloir implémenter un générateur de nombres aléatoires qui pourra aussi être réutilisé plus tard.
 
 #### Durée
 
@@ -152,14 +156,15 @@ Itération 5
 
 ### Objectifs
 
-Système d'entrée de paramètre pour chaque projet, coder un scheduler afin de répartir le travail entre chaque peer.
- - Gestion (Spécification/Conception/Rédaction/..)
- - Développement de l'infrastructure  
-     - Création d'une collection destinée à l'enregistrement des paramètres des projets.
+- Objectif général
 
- - Développement des fonctionnalités  
-     - Mise en place d'un formulaire complexe afin de permettre à l'utilisateur d'entrer des séries de paramètres. Ce formulaire doit permettre un maximum de souplesse dans le but de supporter un nombre maximum de cas d'utilisation des shaders. Ces différents paramètres seront ensuite entrer dans la base de données et envoyées au peer en même temps que le shader associé.
-     - Mise en place d'un scheduler permettant de répartir les calculs à effectuer entre les différents peers. Ce scheduler doit gérer une file d'attente de tâches à effectuer pour chaque projet, puis les répartir au mieux (selon la puissance des peers, si possible). Si une tâche ne peut pas être effectuée entièrement par un peer (déconnexion, crash, etc.), la tâche est alors remise dans la file du scheduler.
+  - Système d'entrée de paramètre pour chaque projet, coder un scheduler afin de répartir le travail entre chaque peer.
+
+- Objectifs détaillés
+  
+  - Création d'une collection destinée à l'enregistrement des paramètres des projets.
+  - Mise en place d'un formulaire complexe afin de permettre à l'utilisateur d'entrer des séries de paramètres. Ce formulaire doit permettre un maximum de souplesse dans le but de supporter un nombre maximum de cas d'utilisation des shaders. Ces différents paramètres seront ensuite entrer dans la base de données et envoyées au peer en même temps que le shader associé.
+  - Mise en place d'un scheduler permettant de répartir les calculs à effectuer entre les différents peers. Ce scheduler doit gérer une file d'attente de tâches à effectuer pour chaque projet, puis les répartir au mieux (selon la puissance des peers, si possible). Si une tâche ne peut pas être effectuée entièrement par un peer (déconnexion, crash, etc.), la tâche est alors remise dans la file du scheduler.
 
 #### Durée
 
@@ -177,20 +182,16 @@ Itération 6
 
 ### Objectifs
 
-- Objectif général (résumé) en une phrase  
-Intégration du système de compte et droits sur les pages. Coder un shader calculant une fractale (probablement Mandelbrot).
+- Objectif général (résumé) en une phrase
+
+  - Intégration du système de compte et droits sur les pages. Coder un shader calculant une fractale (probablement Mandelbrot).
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
 
- a. Gestion (Spécification/Conception/Rédaction/..)
-     - Créer des shaders réutilisables et permettant de tester les limites du système.
-     - Un shader calculant une fractale est intéressant dans la mesure où il permettra de tester la capacité du système à traiter une grande quantité de données. De plus il est intéressant d'avoir un résultat visuel.
-
- b. Développement de l'infrastructure  
-     - Créer les nouvelles entrées dans la base de donnée
-
- c. Développement des fonctionnalités
-     - Possibilité de voir les comptes utilisateurs, modifier leurs droits
+  - Créer des shaders réutilisables et permettant de tester les limites du système.
+  - Un shader calculant une fractale est intéressant dans la mesure où il permettra de tester la capacité du système à traiter une grande quantité de données. De plus il est intéressant d'avoir un résultat visuel.
+  - Créer les nouvelles entrées dans la base de donnée
+  - Possibilité de voir les comptes utilisateurs, modifier leurs droits
 
 #### Durée
 
