@@ -77,18 +77,6 @@ Une semaine
 
 
 
-#### Bilan d’une itération
-
-- Degré d'avancement dans la mise en œuvre des objectifs prévus pour cette itération
-- Révision de(s) itération(s) suivante(s)
-  - Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)
-  - Apporter des précisions éventuelles
-- Autocritique éventuelle, ce qui aurait pu être amélioré (du point de vue de la gestion de projet)
-- Par collaborateur (partie personnelle, rédigée par chacun des collaborateurs)
-  - Description du travail accompli, difficultés rencontrées, autocritique éventuelle
-  - Effort effectué et effort prévu (à commenter)
-  
-
 Itération 3
 ------------
 
