@@ -26,7 +26,7 @@ Itération 1
   - Création/Gestion/Liste des organisations et projets
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
-  - Le shader minimal effectue un simple opération à partir d'entrée donnée en Javascript et retroune le résultat de cette opération au Javascript. Ce retour doit ce faire via une texture, donc le script doit pouvoir lire les valeurs de chaque pixel de l'image afin d'en retirer les informations nécessaire. Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
+  - Le shader minimal effectue un simple algorithme et retourne la valeur dans une texture. Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
   - Un utilisateur doit pouvoir créer, gérer et lister des organisations ainsi que leurs projets. Pour ce faire, il disposera de différents formulaires HTML. Une fois ces formulaires validés, les données seront ajoutées à la base de données.
 
 ### Durée
@@ -95,9 +95,15 @@ Itération 3
 ### Objectif
 
 - Objectif général (résumé) en une phrase
-  Côté shaders: Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet.
 
-- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
+  - Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet.
+  - Les peers doivent renvoyer les résultats au serveur.
+
+- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
+
+  - Le shader simple effectue un algorithme ayant des paramètres d'entrée donné en Javascript et retroune le résultat de cette opération au Javascript. Ce retour doit ce faire via une texture, donc le script doit pouvoir lire les valeurs de chaque pixel de l'image afin d'en retirer les informations nécessaire.
+
+  - La communication entre les peers et le serveur doit fonctionner au mieux pour pouvoir récupérer les résultats des calculs et les ajouter dans la base de données.
 
 #### Durée
 
@@ -107,11 +113,11 @@ Une semaine
 
 Du 6 mai au 13 mai 2015
 
+#### Partage du travail entre les membres du groupe
+
+
 #### Effort escompté  
 
-
-
-#### Bilan d’une itération  
 
 
 Itération 4
@@ -136,6 +142,10 @@ Une semaine
 Du 13 mai au 20 mai 2015
 
 #### Partage du travail entre les membres du groupe
+
+
+#### Effort escompté  
+
 
 Itération 5
 ------------
@@ -203,19 +213,15 @@ Itération 7
 
 ### Objectifs
 
-- Objectif général (résumé) en une phrase  
-Outils d'administrations (tous les droits sur le site web) et coder des modèles de shaders réutilisables et paramétriques (bis). Création d'une API basique implémentant quelques fonctions nécessaires en WebGL.
+- Objectif général (résumé) en une phrase
+
+  - Outils d'administrations (tous les droits sur le site web) et coder des modèles de shaders réutilisables et paramétriques (bis). Création d'une API basique implémentant quelques fonctions nécessaires en WebGL.
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
 
-  a. Gestion (Spécification/Conception/Rédaction/..)
-            - Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
-
-  b. Développement de l'infrastructure  
-            - Créer une nouvelle vue pour afficher l'administration
-
-  c. Développement des fonctionnalités
-            - Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
+  - Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
+  - Créer une nouvelle vue pour afficher l'administration
+  - Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
 
 
 #### Durée
