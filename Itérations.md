@@ -19,8 +19,14 @@ Itération 1
 -----------
 ### Objectifs
 
-- Faire un shader minimal qui marche et qui renvoie des données, Coder un shader de Benchmarking 
-- Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
+
+- Objectif général (résumé) en une phrase  
+  - Faire un shader minimal qui marche et qui renvoie des données, Coder un shader de Benchmarking. 
+  - Création/Gestion/Liste des organisations et projets
+
+- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
+  - Le shader minimal effectue un simple opération à partir d'entrée donnée en Javascript et retroune le résultat de cette opération au Javascript. Ce retour doit ce faire via une texture, donc le script doit pouvoir lire les valeurs de chaque pixel de l'image afin d'en retirer les informations nécessaire. Le shader tourne sur le processeur graphique du client et va stocker les résultats sous format RGBA.
+  - Un utilisateur doit pouvoir créer, gérer et lister des organisations ainsi que leurs projets. Pour ce faire, il disposera de différents formulaires HTML. Une fois ces formulaires validés, les données seront ajoutées à la base de données.
 
 ### Durée
 
@@ -41,20 +47,20 @@ Itération 2
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
  * Gestion (Spécification/Conception/Rédaction/..)
-    - 	Les shaders exécutés sur les machines des clients doivent retourner des résultats au serveur. Le but côté shaders de cette itération est de mettre en place un protocole de communication qui pourra ensuite permettre au serveur d'interpréter les résultats et aux organisations/utilisateur de les télécharger.
+    -   Les shaders exécutés sur les machines des clients doivent retourner des résultats au serveur. Le but côté shaders de cette itération est de mettre en place un protocole de communication qui pourra ensuite permettre au serveur d'interpréter les résultats et aux organisations/utilisateur de les télécharger.
 
  * Développement de l'infrastructure
-	  
+    
  * Développement des fonctionnalités
-		  1. Les décrire en faisant référence aux cas d’utilisation
-		  2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
-    			- Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):
+      1. Les décrire en faisant référence aux cas d’utilisation
+      2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
+          - Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):
 
-    		a. Dire alors quelles étapes sont développées
+        a. Dire alors quelles étapes sont développées
 
     b. Dire ce que l’on pourra voir & faire
 
-  	3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)
+    3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)
 
 Le protocole pourra être adapté en fonction du développement des autres fonctionnalités.
 
@@ -73,7 +79,7 @@ Fabien, Sacha - ??
 
 #### Effort escompté
 1. Effort total (cumul des heures de travail pour l’ensemble des membres du groupe)
-	- En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.
+  - En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.
 
 2. Si le travail a été partagé entre les différents membres du groupe, indiqué l’effort escompté pour chacun des membres du groupe
 
@@ -81,12 +87,12 @@ Fabien, Sacha - ??
 
 - Degré d'avancement dans la mise en œuvre des objectifs prévus pour cette itération
 - Révision de(s) itération(s) suivante(s)
-	- Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)
-	- Apporter des précisions éventuelles
+  - Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)
+  - Apporter des précisions éventuelles
 - Autocritique éventuelle, ce qui aurait pu être amélioré (du point de vue de la gestion de projet)
 - Par collaborateur (partie personnelle, rédigée par chacun des collaborateurs)
-	- Description du travail accompli, difficultés rencontrées, autocritique éventuelle
-	- Effort effectué et effort prévu (à commenter)
+  - Description du travail accompli, difficultés rencontrées, autocritique éventuelle
+  - Effort effectué et effort prévu (à commenter)
   
 
 Itération 3
@@ -96,19 +102,19 @@ Itération 3
 - Objectif général (résumé) en une phrase  
 Côté shaders: Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet  
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
-  	* Gestion (Spécification/Conception/Rédaction/..)
+    * Gestion (Spécification/Conception/Rédaction/..)
 
-  	* Développement de l'infrastructure
+    * Développement de l'infrastructure
 
-  	* Développement des fonctionnalités
+    * Développement des fonctionnalités
  
-   		1. Les décrire en faisant référence aux cas d’utilisation
-   		2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
+      1. Les décrire en faisant référence aux cas d’utilisation
+      2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
 
       * Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):
     * Dire alors quelles étapes sont développées
     * Dire ce que l’on pourra voir & faire  
-  				On pourra interpréter les résultats graphiques des shaders en différents types.   
+          On pourra interpréter les résultats graphiques des shaders en différents types.   
    3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)  
 
 
@@ -123,7 +129,7 @@ Indiquer les responsabilités de chacun si ces dernières ont été planifie
 
 #### Effort escompté  
 1. Effort total (cumul des heures de travail pour l’ensemble des membres du groupe)  
-  	- En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.  
+    - En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.  
 
 2. Si le travail a été partagé entre les différents membres du groupe, indiqué l’effort escompté pour chacun des membres du groupe  
 
@@ -131,13 +137,13 @@ Indiquer les responsabilités de chacun si ces dernières ont été planifie
 
 - Degré d'avancement dans la mise en œuvre des objectifs prévus pour cette itération  
 - Révision de(s) itération(s) suivante(s)  
-	- Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)  
-	- Apporter des précisions éventuelles  
+  - Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)  
+  - Apporter des précisions éventuelles  
 
 - Autocritique éventuelle, ce qui aurait pu être amélioré (du point de vue de la gestion de projet)  
 - Par collaborateur (partie personnelle, rédigée par chacun des collaborateurs)  
-	- Description du travail accompli, difficultés rencontrées, autocritique éventuelle  
-	- Effort effectué et effort prévu (à commenter)
+  - Description du travail accompli, difficultés rencontrées, autocritique éventuelle  
+  - Effort effectué et effort prévu (à commenter)
 
 Itération 4
 ------------
@@ -223,14 +229,14 @@ Outils d'administrations (tous les droits sur le site web) et coder des modèles
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
 
- 	a. Gestion (Spécification/Conception/Rédaction/..)
-        		- Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
+  a. Gestion (Spécification/Conception/Rédaction/..)
+            - Créer des shaders réutilisables comme Monte Carlo, minage de bitcoins etc.
 
- 	b. Développement de l'infrastructure  
-        		- Créer une nouvelle vue pour afficher l'administration
+  b. Développement de l'infrastructure  
+            - Créer une nouvelle vue pour afficher l'administration
 
- 	c. Développement des fonctionnalités
-        		- Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
+  c. Développement des fonctionnalités
+            - Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
 
 
 #### Durée
