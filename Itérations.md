@@ -37,6 +37,10 @@ Une semaine
 Du 22 avril au 29 avril 2015
 
 ### Effort escompté
+Sacha: Création de l'environement de travail, création de la base de donnée
+Fabien: Ajout de divers module frontend, base de style, création des formulaires
+Léonard et Henrik: Réfléxion sur les possiblité de communication entre Javascript et les shaders, création des shaders simples et de benchmarking.
+
 
 Itération 2
 -----------
