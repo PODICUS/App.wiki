@@ -39,7 +39,7 @@ Du 22 avril au 29 avril 2015
 
 #### Partage du travail entre les membres du groupe
 
-Sacha: Création de l'environement de travail, création de la base de donnée
+Sacha: Création de l'environnement de travail, création de la base de donnée
 Fabien: Ajout de divers module frontend, base de style, création des formulaires
 Léonard et Henrik: Réfléxion sur les possiblité de communication entre Javascript et les shaders, création des shaders simples et de benchmarking.
 
@@ -71,10 +71,13 @@ Une semaine
 #### Partage du travail entre les membres du groupe
 
 - Leonard, Henrik - Protocole shader <-> server
-- Fabien, Sacha - ??
+- Fabien, Sacha -
 
 #### Effort escompté
 
+- Sacha: 6h
+- Fabien: 6h
+- Léonard et Henrik: 7h
 
 
 Itération 3
@@ -103,9 +106,15 @@ Du 6 mai au 13 mai 2015
 
 #### Partage du travail entre les membres du groupe
 
+- Sacha & Fabien : partie serveur, gestion des résultats
+- Leonard : Convertir des floats depuis IEEE 754 vers des pixels en RGBA.
+- Henrik : Interpréter les valeurs de retour (RGBA) selon le type voulu du projet
 
 #### Effort escompté  
 
+- Sacha: 5h
+- Fabien: 6h
+- Léonard et Henrik: 8h
 
 
 Itération 4
@@ -135,8 +144,14 @@ Du 13 mai au 20 mai 2015
 
 #### Partage du travail entre les membres du groupe
 
+- Sacha & Fabien : partie web
+- Henrik & Leonard : coder un scheduler
 
 #### Effort escompté  
+
+- Sacha: 8h
+- Fabien: 5h
+- Léonard et Henrik: 7h
 
 
 Itération 5
@@ -164,9 +179,14 @@ Du 20 mai au 27 mai 2015
 
 #### Partage du travail entre les membres du groupe
 
+- Sacha & Fabien : partie web
+- Henrik & Leonard : coder un scheduler
 
-#### Effort escompté  
+#### Effort escompté 
 
+- Sacha: 4h
+- Fabien: 5h
+- Léonard et Henrik: 11h
 
 Itération 6
 ------------
@@ -201,6 +221,10 @@ Leonard: Création du shader fractal
 
 #### Effort escompté  
 
+- Sacha: 4h
+- Fabien: 4h
+- Léonard et Henrik: 8h
+
 Itération 7
 ------------
 
@@ -229,6 +253,9 @@ Du 3 juin au 10 juin 2015
 
 - Sacha & Fabien: Création de l'interface admin
 - Henrik: Création du shader de minage bitcoin
-- Leonard: Création du shader monte carlo
+- Leonard: Création du shader monte carlo et autre cas
 
 #### Effort escompté  
+- Sacha: 9h
+- Fabien: 9h
+- Léonard et Henrik: 10h
