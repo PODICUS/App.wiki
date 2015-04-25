@@ -17,6 +17,7 @@ Détails
 
 Itération 1
 -----------
+
 ### Objectifs
 
 
@@ -36,56 +37,45 @@ Une semaine
 
 Du 22 avril au 29 avril 2015
 
-### Effort escompté
+#### Partage du travail entre les membres du groupe
+
 Sacha: Création de l'environement de travail, création de la base de donnée
 Fabien: Ajout de divers module frontend, base de style, création des formulaires
 Léonard et Henrik: Réfléxion sur les possiblité de communication entre Javascript et les shaders, création des shaders simples et de benchmarking.
 
+### Effort escompté
+
+Sacha: 7h
+Fabien: 5h
+Léonard et Henrik: 7h
 
 Itération 2
 -----------
+
 ### Objectifs
 
 - Objectif général (résumé) en une phrase
   - Créer un protocole de communication shaders ↔ Serveur
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories
- * Gestion (Spécification/Conception/Rédaction/..)
-    -   Les shaders exécutés sur les machines des clients doivent retourner des résultats au serveur. Le but côté shaders de cette itération est de mettre en place un protocole de communication qui pourra ensuite permettre au serveur d'interpréter les résultats et aux organisations/utilisateur de les télécharger.
-
- * Développement de l'infrastructure
-    
- * Développement des fonctionnalités
-      1. Les décrire en faisant référence aux cas d’utilisation
-      2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
-          - Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):
-
-        a. Dire alors quelles étapes sont développées
-
-    b. Dire ce que l’on pourra voir & faire
-
-    3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)
-
-Le protocole pourra être adapté en fonction du développement des autres fonctionnalités.
-
+  - Les shaders exécutés sur les machines des clients doivent retourner des résultats au serveur. Le but côté shaders de cette itération est de mettre en place un protocole de communication qui pourra ensuite permettre au serveur d'interpréter les résultats et aux organisations/utilisateur de les télécharger.
 
 #### Durée
-(en nombre de semaines, normalement une semaine)
-1
+
+Une semaine
 
 #### Dates de début et de fin
-Une itération commence normalement le jour du labo.
-07/05 - 13/05
-Partage du travail entre les membres du groupe
-Indiquer les responsabilités de chacun si ces dernières ont été planifiées à l’avance
+
+29 avril au 6 mai 2015
+
+#### Partage du travail entre les membres du groupe
+
 Leonard, Henrik - Protocole shader <-> server
 Fabien, Sacha - ??
 
 #### Effort escompté
-1. Effort total (cumul des heures de travail pour l’ensemble des membres du groupe)
-  - En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.
 
-2. Si le travail a été partagé entre les différents membres du groupe, indiqué l’effort escompté pour chacun des membres du groupe
+
 
 #### Bilan d’une itération
 
@@ -103,51 +93,26 @@ Itération 3
 ------------
 
 ### Objectif
-- Objectif général (résumé) en une phrase  
-Côté shaders: Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet  
+
+- Objectif général (résumé) en une phrase
+  Côté shaders: Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet.
+
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
-    * Gestion (Spécification/Conception/Rédaction/..)
 
-    * Développement de l'infrastructure
+#### Durée
 
-    * Développement des fonctionnalités
- 
-      1. Les décrire en faisant référence aux cas d’utilisation
-      2. Dire si le cas d’utilisation est réalisé en entier ou partiellement
+Une semaine
 
-      * Dans le cas où le cas d’utilisation est réalisé partiellement (ce qui est souvent le cas):
-    * Dire alors quelles étapes sont développées
-    * Dire ce que l’on pourra voir & faire  
-          On pourra interpréter les résultats graphiques des shaders en différents types.   
-   3. Dire encore s’il s’agit d’un développement définitif ou d’un développement qui sera amélioré dans des itérations ultérieures (par exemple du point de vue de l’interface Homme-Machine)  
+#### Dates de début et de fin
 
 
-#### Durée  
-(en nombre de semaines, normalement une semaine)  
-
-#### Dates de début et de fin   
-Une itération commence normalement le jour du labo.  
-
-Partage du travail entre les membres du groupe  
-Indiquer les responsabilités de chacun si ces dernières ont été planifiées à l’avance  
 
 #### Effort escompté  
-1. Effort total (cumul des heures de travail pour l’ensemble des membres du groupe)  
-    - En moyenne (sur l’ensemble du projet), compter 6 périodes (environ 5h30) de travail par personne par semaine. Toutefois, d’une itération à l’autre, cela peut varier.  
 
-2. Si le travail a été partagé entre les différents membres du groupe, indiqué l’effort escompté pour chacun des membres du groupe  
+
 
 #### Bilan d’une itération  
 
-- Degré d'avancement dans la mise en œuvre des objectifs prévus pour cette itération  
-- Révision de(s) itération(s) suivante(s)  
-  - Mentionner les changements éventuels avec ce qui était prévu initialement (objectifs, partage du travail, effort prévu pour chacun, changement de rôle des participants..)  
-  - Apporter des précisions éventuelles  
-
-- Autocritique éventuelle, ce qui aurait pu être amélioré (du point de vue de la gestion de projet)  
-- Par collaborateur (partie personnelle, rédigée par chacun des collaborateurs)  
-  - Description du travail accompli, difficultés rencontrées, autocritique éventuelle  
-  - Effort effectué et effort prévu (à commenter)
 
 Itération 4
 ------------
@@ -163,9 +128,12 @@ Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet, f
      - Les simulations de Monte-Carlo requièrent de pouvoir générer une grande quantité de nombres aléatoires, ce qui n'est pas directement possible en WebGL. Il va donc falloir implémenter un générateur de nombres aléatoires qui pourra aussi être réutilisé plus tard.
 
 #### Durée
+
 Une semaine
 
 #### Dates de début et de fin
+
+Du 13 mai au 20 mai 2015
 
 #### Partage du travail entre les membres du groupe
 
@@ -184,9 +152,12 @@ Système d'entrée de paramètre pour chaque projet, coder un scheduler afin de 
      - Mise en place d'un scheduler permettant de répartir les calculs à effectuer entre les différents peers. Ce scheduler doit gérer une file d'attente de tâches à effectuer pour chaque projet, puis les répartir au mieux (selon la puissance des peers, si possible). Si une tâche ne peut pas être effectuée entièrement par un peer (déconnexion, crash, etc.), la tâche est alors remise dans la file du scheduler.
 
 #### Durée
+
 Une semaine
 
 #### Dates de début et de fin
+
+Du 20 mai au 27 mai 2015
 
 #### Partage du travail entre les membres du groupe
 
@@ -212,11 +183,15 @@ Intégration du système de compte et droits sur les pages. Coder un shader calc
      - Possibilité de voir les comptes utilisateurs, modifier leurs droits
 
 #### Durée
+
 Une semaine pour la partie web, deux semaines pour les shaders
 
 #### Dates de début et de fin
 
+Du 27 mai au 3 juin 201
+
 #### Partage du travail entre les membres du groupe
+
 Sacha: Création du modèle dans la base de donnée
 Fabien: Création de l'interface (basic) pour interfacer avec la base de donnée
 Henrik: Création du shader de minage bitcoin
@@ -244,9 +219,12 @@ Outils d'administrations (tous les droits sur le site web) et coder des modèles
 
 
 #### Durée
+
 Une semaine
 
 #### Dates de début et de fin
+
+Du 3 juin au 10 juin 2015
 
 #### Partage du travail entre les membres du groupe
 Sacha & Fabien: Création de l'interface admin
