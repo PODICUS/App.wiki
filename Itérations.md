@@ -56,9 +56,11 @@ Itération 2
 
 - Objectif général
   - Créer un protocole de communication shaders ↔ Serveur
+  - Upload de shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calculs sur leur machine.
 
 - Objectifs détaillés
   - Les shaders exécutés sur les machines des clients doivent retourner des résultats au serveur. Le but côté shaders de cette itération est de mettre en place un protocole de communication qui pourra ensuite permettre au serveur d'interpréter les résultats et aux organisations/utilisateur de les télécharger.
+  - Les shaders doivent pouvoir être envoyé sur le serveur, stocké en base de données et rendu sur demande. Les peers doivent pouvoir cliquer sur un bouton téléchargeant le shader et lançant les calculs.
 
 #### Durée
 
@@ -70,8 +72,9 @@ Une semaine
 
 #### Partage du travail entre les membres du groupe
 
-- Leonard, Henrik - Protocole shader <-> server
-- Fabien, Sacha -
+- Leonard, Henrik: Protocole shader <-> server
+- Fabien: Lancement des calculs à partir d'un clic sur un bouton
+- Sacha: Formulaire d'envoi du shader et stockage de ce dernier
 
 #### Effort escompté
 
