@@ -37,7 +37,7 @@ Une semaine
 
 Du 22 avril au 29 avril 2015
 
-#### Partage du travail entre les membres du groupe
+### Partage du travail entre les membres du groupe
 
 Sacha: Création de l'environnement de travail, création de la base de donnée
 Fabien: Ajout de divers module frontend, base de style, création des formulaires
@@ -48,6 +48,51 @@ Léonard et Henrik: Réfléxion sur les possiblité de communication entre Javas
 - Sacha: 8h
 - Fabien: 5h
 - Léonard et Henrik: 7h
+
+### Bilan de l’itération
+
+#### Degré d’avancement
+
+L'itération a été terminée avec succès. Toutefois, quelques problème de comportement sur les shaders sont à noter.  
+Par exemple, les shaders effectuent le calcul à chaque nouvelle frame au lieu d'une seul fois par lancement du script. De plus, le nombre d'opération du langage est très fortement limité et la récupération des données s'avère fastidieuse.
+
+#### Révision des itérations suivantes
+
+Des tests approfondis de faisabilité par rapport à l'utilisation de _fragment shaders_ pour les calculs sont à effectuer.
+
+Tâches ajoutées:
+- Léonard et Sacha: faire des tests de faisabilité avec des shaders WebGL. (2h)
+- Fabien: faire des tests de faisabilité avec la lib WebCLGL.js. (1h30)
+
+#### Autocritique éventuelle
+
+La communication à distance entre les membres (chat, vidéo-conférence) peut encore être améliorée.
+
+#### Travail accompli
+
+- **Sacha Bron**  
+Apprentissage approfondi des différentes technologies utilisées: Meteor.js, MongoDB, différentes glues, WebGL. Implémentation complète des schémas de collections et des formulaires de création des organisations et projets.
+
+- **Fabien Salathe**  
+Lecture et apprentissage de la documentation de LESS ainsi que de meteor. Code javascript pour meteor (routes, templates, configuration de Meteor.js). Design du logo.
+
+- **Henrik Akesson**  
+Etude de WebGL, HTML/Javascript, développement de _minimalPi.html_, développement d’un shader minimal de benchmark, permettant à l’application de déterminer la puissance d’une machine cliente afin de pouvoir attribuer des processus et intervalles de calcul appropriés (cf _minimalPi_).
+
+- **Léonard Berney**  
+Étude de WebGL, implémentation d’un système de types permettant de convertir des entiers et floats en RGBA.
+Ecriture de shaders de tests.
+
+#### Effort effectué
+
+- Sacha: 8h
+- Fabien: 7h
+- Léonard: 5h
+- Henrik: 5h
+
+#### Effort prévu
+
+Aucune modification n'est à apporter.
 
 Itération 2
 -----------
@@ -62,26 +107,25 @@ Itération 2
   - Les shaders exécutés sur les machines des clients doivent retourner des résultats au serveur. Le but côté shaders de cette itération est de mettre en place un protocole de communication qui pourra ensuite permettre au serveur d'interpréter les résultats et aux organisations/utilisateur de les télécharger.
   - Les shaders doivent pouvoir être envoyé sur le serveur, stocké en base de données et rendu sur demande. Les peers doivent pouvoir cliquer sur un bouton téléchargeant le shader et lançant les calculs.
 
-#### Durée
+### Durée
 
 Une semaine
 
-#### Dates de début et de fin
+### Dates de début et de fin
 
 29 avril au 6 mai 2015
 
-#### Partage du travail entre les membres du groupe
+### Partage du travail entre les membres du groupe
 
 - Leonard, Henrik: Protocole shader <-> server
 - Fabien: Lancement des calculs à partir d'un clic sur un bouton
 - Sacha: Formulaire d'envoi du shader et stockage de ce dernier
 
-#### Effort escompté
+### Effort escompté
 
 - Sacha: 6h
 - Fabien: 6h
 - Léonard et Henrik: 7h
-
 
 Itération 3
 ------------
@@ -99,21 +143,21 @@ Itération 3
 
   - La communication entre les peers et le serveur doit fonctionner au mieux pour pouvoir récupérer les résultats des calculs et les ajouter dans la base de données.
 
-#### Durée
+### Durée
 
 Une semaine
 
-#### Dates de début et de fin
+### Dates de début et de fin
 
 Du 6 mai au 13 mai 2015
 
-#### Partage du travail entre les membres du groupe
+### Partage du travail entre les membres du groupe
 
 - Sacha & Fabien : partie serveur, gestion des résultats
 - Leonard : Convertir des floats depuis IEEE 754 vers des pixels en RGBA.
 - Henrik : Interpréter les valeurs de retour (RGBA) selon le type voulu du projet
 
-#### Effort escompté  
+### Effort escompté  
 
 - Sacha: 5h
 - Fabien: 6h
