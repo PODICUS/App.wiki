@@ -6,5 +6,5 @@
 5. Le serveur stocke le résultat et attend d'éventuels autres résultats.
 6. Une fois tous les résultats intermédiaires obtenus, le serveur combine ces résultats et les envoie à l'organisation à qui appartient le projet.
 
-## Protocol de communication client-serveur
+## Protocole de communication client-serveur
 ![](http://imgh.us/communication_client-serveur_1.svg)
