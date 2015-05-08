@@ -153,7 +153,7 @@ Du 6 mai au 13 mai 2015
 ### Partage du travail entre les membres du groupe
 
 - Sacha & Fabien : partie serveur, gestion des résultats
-- Leonard : Convertir des floats depuis IEEE 754 vers des pixels en RGBA.
+- Léonard : écrire le dockerFile
 - Henrik : Interpréter les valeurs de retour (RGBA) selon le type voulu du projet
 
 ### Effort escompté  
