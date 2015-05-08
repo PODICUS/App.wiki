@@ -1,7 +1,7 @@
 Résumé
 ======
 
-Itération           | Tasks (Website) | Tasks (emscripten)
+Itération           | Tasks (Website) | Tasks (emscripten & shaders)
 ------------------|-----------------|----------------
 [1](#itération-1)   | [Créer et gérer des organisations, créer et gérer des projets](#itération-1) | [Créer un shader minimal qui fonctionne et renvoie des données, Coder un shader de Benchmarking](#itération-1)
 [2](#itération-2) | [Upload de shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calculs sur leur machine.](#itération-2) | [Créer un protocole de communication shaders&nbsp;&harr;&nbsp;Serveur](#itération-2)
