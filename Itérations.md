@@ -135,28 +135,36 @@ Après plusieurs tests, nous avons réalisé que la technologie WebGL n'était p
 - Il est incroyablement complexe d'implémenter des algorithmes en WebGL à cause des limitations du langage (peu de fonctions à disposition, manque d'opérateurs, etc.). Les utilisateurs auraient donc dû passer en temps beaucoup trop élevé pour implémenter des algorithmes même basiques.
 - Un des plus gros problèmes est que WebGL ne supporte pas la double précision. Faire des gros calculs pour au final n’obtenir que quelques chiffres de précision n'a pas d'intérêt.
 - Dans les tests que nous avons effectués, les shaders n'étaient souvent pas portables et fonctionnaient rarement sur plus d'un navigateur.
-- Il arrivait fréquemment que lorsque la charge de calcul était élevée le driver de la carte graphique plantait.
+- Il arrivait fréquemment que, lorsque la charge de calcul était élevée, le driver de la carte graphique plante.
 
 C'est donc toutes ces raisons qui nous ont incités à abandonner WebGL au profit d'asm.js. Les programmes seront nettement plus simple à écrire pour les utilisateurs et fonctionneront sans problème sur chaque navigateur.
 
 #### Travail effectué
 - **Sacha**
-
- création d'un système d'upload de fichiers,
- création d'une page de gestion de projets
+Création d'un système d'upload de fichiers, création d'une page de gestion de projets.
 
 - **Fabien**
-
- création d'un bouton
+Création d'un bouton permettant de lancer les calculs du côté du client.
 
 - **Léonard, Henrik**
-
- écriture de shaders de tests et benchmarks,
- découverte de l'impossibilité de continuer avec WebGL
+Écriture de shaders de tests et benchmarks, découverte et approfondissement quant à l'impossibilité de continuer d'utiliser WebGL.
 
 #### Changements dans la planification des itérations
-- L'itération 3 à été complétement revue.
+- L'itération 3 doit être complètement revue.
 - La partie "shaders" des itérations suivantes sera à replanifier en tenant compte des derniers changement de conception.
+
+
+#### Effort effectué
+
+- Sacha: 5h
+- Fabien: 2h
+- Léonard: 5h
+- Henrik: 3h
+
+#### Effort prévu
+
+La replanification des itérations va demander une légère charge de travail supplémentaire.  
+Cependant, l'utilisation d'_asm.js_ sera probablement un gain de temps, étant donné que tous les tests seront fait dans des langages connus des développeurs.
 
 Itération 3
 ------------
