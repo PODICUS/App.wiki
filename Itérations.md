@@ -5,7 +5,7 @@ Itération           | Tasks (Website) | Tasks (shaders)
 ------------------|-----------------|----------------
 [1](#itération-1)   | [Créer et gérer des organisations, créer et gérer des projets](#itération-1) | [Créer un shader minimal qui fonctionne et renvoie des données, Coder un shader de Benchmarking](#itération-1)
 [2](#itération-2) | [Upload de shaders sur les projets, Les Peers doivent pouvoir cliquer sur un bouton lançant les calculs sur leur machine.](#itération-2) | [Créer un protocole de communication shaders&nbsp;&harr;&nbsp;Serveur](#itération-2)
-[3](#itération-3) | [Les peers doivent renvoyer les résultats au serveur](#itération-3) | [Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet](#itération-3)
+[3](#itération-3) | [Les peers doivent renvoyer les résultats au serveur](#itération-3) | [Créer un script Docker pour automatiquement créer et lancer un container contenant emsripten au lancement du serveur.](#itération-3)
 [4](#itération-4) | [Le serveur doit pouvoir traiter et afficher les résultats pour chaque projet](#itération-4) | [Coder un shader qui exécute une simulation de Monte-Carlo.](#itération-4)
 [5](#itération-5) | [Système d'entrée de paramètre pour chaque projet](#itération-5) | [Créer un scheduler afin de répartir le travail entre chaque peer](#itération-5)
 [6](#itération-6) | [Intergration du système de compte et droits sur les pages](#itération-6) | [Coder des modèles de shaders réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)](#itération-6)
