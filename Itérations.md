@@ -134,14 +134,13 @@ Itération 3
 
 - Objectif général
 
-  - Convertir des floats depuis IEEE 754 vers des pixels en RGBA. Interpréter les valeurs de retour (RGBA) selon le type voulu du projet.
-  - Les peers doivent renvoyer les résultats au serveur.
+  - Creer un script Docker qui doit créer un container et installer emscripten au démarrage du serveur.
 
 - Objectifs détaillés
 
-  - Le shader simple effectue un algorithme ayant des paramètres d'entrée donné en Javascript et retroune le résultat de cette opération au Javascript. Ce retour doit ce faire via une texture, donc le script doit pouvoir lire les valeurs de chaque pixel de l'image afin d'en retirer les informations nécessaire.
-
-  - La communication entre les peers et le serveur doit fonctionner au mieux pour pouvoir récupérer les résultats des calculs et les ajouter dans la base de données.
+  - Le but d'avoir un container pour contenir emscripten est d'augmenter la sécurité du serveur.
+  - Un utilisateur envoyant du code malicieux ne pourra pas récupérer de données liées au serveur, car un container ne peux pas accéder au système hôte.
+  - Dans le cas où le container est corrompu, il suffit de le détruire et de le recréer avec le même script.
 
 ### Durée
 
