@@ -141,13 +141,16 @@ C'est donc toutes ces raisons qui nous ont incités à abandonner WebGL au profi
 
 #### Travail effectué
 - **Sacha**
+
  création d'un système d'upload de fichiers,
  création d'une page de gestion de projets
 
 - **Fabien**
+
  création d'un bouton
 
 - **Léonard, Henrik**
+
  écriture de shaders de tests et benchmarks,
  découverte de l'impossibilité de continuer avec WebGL
 
