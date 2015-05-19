@@ -210,12 +210,13 @@ Certaines itérations ont été ré-écrite afin de correspondre à l'abandon de
 
 #### Révision des itérations suivantes
 
-Des tests approfondis de faisabilité par rapport à l'utilisation de _fragment shaders_ pour les calculs sont à effectuer.
+- L'[itération 4](#itération-4) et l'[itération 6](#itération-6) ont été presque totalement ré-écrite.
+- Le terme de _shader_ a été remplacé par _programme_.
 
 #### Travail accompli
 
 - **Sacha Bron**  
-Ré-écriture des itérations
+Ré-écriture des itérations.
 
 - **Fabien Salathe**  
 Intergration de LLVM et Emscripten dans Docker.
