@@ -200,6 +200,7 @@ Du 6 mai au 13 mai 2015
 - Sacha: 5h
 - Fabien: 6h
 - Léonard et Henrik: 8h
+
 ### Bilan de l’itération
 
 #### Degré d’avancement
