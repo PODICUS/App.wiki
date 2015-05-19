@@ -200,6 +200,41 @@ Du 6 mai au 13 mai 2015
 - Sacha: 5h
 - Fabien: 6h
 - Léonard et Henrik: 8h
+### Bilan de l’itération
+
+#### Degré d’avancement
+
+L'itération a été effectuée avec succès. Le script Docker peut être lancé en une seule ligne de commande. Il va s'occuper de prendre un fichier C/C++, le compiler en asm.js à l'aide de LLVM et Emscripten, puis déposer le fichier dans un dossier. Un programme de test a été écrit en C++.  
+Certaines itérations ont été ré-écrite afin de correspondre à l'abandon de la technologie WebGL, jugée trop peu mature et trop imprécise.
+
+#### Révision des itérations suivantes
+
+Des tests approfondis de faisabilité par rapport à l'utilisation de _fragment shaders_ pour les calculs sont à effectuer.
+
+#### Travail accompli
+
+- **Sacha Bron**  
+Ré-écriture des itérations
+
+- **Fabien Salathe**  
+Intergration de LLVM et Emscripten dans Docker.
+
+- **Henrik Akesson**  
+Création et configuration du Docker.
+
+- **Léonard Berney**  
+Création et configuration du Docker.
+
+#### Effort effectué
+
+- Sacha: 4h
+- Fabien: 5h
+- Léonard: 6h
+- Henrik: 5h
+
+#### Effort prévu
+
+Aucune modification n'est à apporter.
 
 
 Itération 4
