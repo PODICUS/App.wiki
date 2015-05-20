@@ -23,4 +23,5 @@ Open a basic tty shell in the VM
 
 ## Compile with Emscripten
 
-    ./emcc podicus/private/emscripten/main.c -o podicus/private/emscripten/pi.js --pre-js podicus/private/emscripten/pre.js --post-js podicus/private/emscripten/post.js
+    cd podicus/private/emscripten
+    emcc main.c -o pi.js --pre-js pre.js --post-js post.js
