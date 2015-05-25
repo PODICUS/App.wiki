@@ -313,15 +313,12 @@ Itération 6
 
 ### Objectifs
 
-- Objectif général (résumé) en une phrase
-  - Intégration du système de compte et droits sur les pages. Coder des modèles de programme réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)
+- Intégration du système de compte et droits sur les pages. Coder des modèles de programme réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)
 
-- Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
-
-  - Créer des programmes réutilisables et permettant de tester les limites du système.
-  - Un programme calculant une fractale est intéressant dans la mesure où il permettra de tester la capacité du système à traiter une grande quantité de données. De plus il est intéressant d'avoir un résultat visuel.
-  - Créer les nouvelles entrées dans la base de donnée
-  - Possibilité de voir les comptes utilisateurs, modifier leurs droits
+- Créer des programmes réutilisables et permettant de tester les limites du système.
+- Un programme calculant une fractale est intéressant dans la mesure où il permettra de tester la capacité du système à traiter une grande quantité de données. De plus il est intéressant d'avoir un résultat visuel.
+- Créer les nouvelles entrées dans la base de donnée
+- Possibilité de voir les comptes utilisateurs, modifier leurs droits
 
 #### Durée
 
