@@ -273,6 +273,45 @@ Du 13 mai au 20 mai 2015
 - Fabien: 5h
 - Léonard et Henrik: 7h
 
+### Bilan de l’itération
+
+#### Degré d’avancement
+
+Les scripts compilés en asm.js peuvent être lancés à l'aide d'un clic sur le bonton permettant de lancer les calculs. Pour ce faire, les scripts doivent être compilé avec `emcc` et les options `--pre-js` et `--post-js` afin d'ajouter le javascript necéssaire à la communication entre le webworker (dans lequel tourne l'asm.js) et le javascript côté client (Meteor). Ces communications se font par le protocole de message standard.
+
+Durant le développement de cette partie, nous avons dû faire plusieurs choix. Tout d'abord, comment permettre de manière simple au créateur du code C/C++, de choisir de renvoyer des données à Podicus, un fois son script compilé en asm.js et executé dans un webworker, sans pour autant compromettre la sécurité de l'écosystème.
+
+La solution choisie est d'utiliser les arguments de la fonction `main(int argc, char** argv)` pour entrer des valeurs dans le programme, et d'utiliser la sortie standard comme flux de communication vers la base de donnée MongoDB.
+
+#### Révision des itérations suivantes
+
+Dans l'itération 6, il faudra rattraper l'objectif qui n'a pas été réalisé: ajouter les résultats en base de donnée et présenter les résultats de manière élégante.
+Finalement, le seul format gérer sera le Json, car il est trop difficile de nommer les balises XML de manière assez génériques pour que cela ait du sens pour n'importe quel projet. De plus, il existe une multitude d'outils permettant de convertir du Json en XML.
+
+#### Travail accompli
+
+- **Sacha Bron**  
+Communication par message entre le webworker et Meteor.  
+Cette communication se fait à l'aide de la fonction `postMessage` et en lui passant tous les arguments nécessaire au programme à l'aide d'un tableau de chaînes de caractères. Pour récupérer la sortie standard du programme, une astuce a été utilisé, permettant de récupérer toutes sorties vers la console Javascript et de les rediriger vers la base de donnée.
+
+- **Fabien Salathe**  
+Bouton de lancement des calculs et création du webworker.  
+Au moment du clic du bonton, Meteor s'occupe de récupérer le bon script asm.js dans la base de donnée MongoDB et l'execute ensuite à l'intérieur d'un webworker.
+
+- **Henrik Akesson et Léonard Berney**  
+Recherche sur un moyen idéal de générer du C pouvant communiquer avec l'extérieur.  
+Il existe une multitude de moyens de communication avec un script asm.js. Par exemple, on peut inclure la bibliothèque `emscripten.h` et profiter de ses fonctionalités, ou encore appeler des fonctions C précises directement depuis le Javascript. Cepandant, ses méthodes, bien que fonctionnelles, ont été écartées car leur implémentation obligeait le programmeur de l'organisation à installer Emscripten ou à créer des fonctions au nom valide. De plus, des erreurs auraient pu apparaitre (fonctions introuvables, fonctions utilisées de manière incorrecte) et une gestion de ces erreurs aurait été imposée. Nous avons donc préféré utiiser les entrées et sorties standards.
+
+#### Effort effectué
+
+- Sacha: 6h
+- Fabien: 5h
+- Léonard: 4h
+- Henrik: 4h
+
+#### Effort prévu
+
+Aucune modification n'est à apporter.
 
 Itération 5
 ------------
