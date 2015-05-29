@@ -347,6 +347,51 @@ Du 20 mai au 27 mai 2015
 - Fabien: 5h
 - Léonard et Henrik: 11h
 
+### Bilan de l’itération
+
+#### Degré d’avancement
+
+Le système de paramétrisation des projets a été mis en place. Il permet aux membres des organisations de définir des paramètres qui seront ensuite transmis aux clients faisant les calculs. Ces paramètres sont des fonctions mathématiques dans lesquels on peut utiliser une variable `x` (par exemple: `x / 2 + sin(x deg)`). Cette variable `x` sera définie pour chaque client par le scheduler. Elle variera itérativement entre `0` et `+∞`.  
+Afin de lire les fonctions mathématiques, nous utilisons la bibliothèque [mathjs](http://mathjs.org/) que nous avons inclus à Meteor.
+
+Les paramètres sont ensuite stockés dans la base de données MongoDB. Ils sont ensuite envoyé aux clients en faisant itérer la variable `x` de la fonction donnée.
+
+Lorsque les clients lancent le programme, ils stockent aussi leur progression dans une collection MongoDB. Un fois les calculs terminés, la progression est mise à jour pour en informer le scheduler.
+
+#### Révision des itérations suivantes
+
+Dans l'itération 6, Nous devons ajouté de la redondance dans les calculs. Cela revient à faire en sorte que plusieurs clients fassent le même calcul afin d'obtenir, par exemple, une vérification des résultats ou des statistiques.
+
+#### Travail accompli
+
+- **Sacha Bron**  
+Génération et passage des paramètres variables au WebWorker de chaque client. Inclusion de mathjs.  
+Le choix d'utiliser des fonctions mathématiques à de nombreux avantages:
+  - Tout le monde connait la synthaxe des fonctions mathématiques (`+`, `-`, `*`, `/` , `^`, `cos(...)`, etc.)
+  - Il est possible d'obtenir n'importe quel valeur de sortie selon `x`.
+  - Nous n'avons besoin que d'une seule variable itérative.  
+Affichage des résultats.  
+Les résultats bruts sont affichés en Json aux membres des organisations. Ils s'agit d'une simple récupération des données stockées sur MongoDB.
+
+- **Fabien Salathe**  
+Mise en place du formulaire d'insertion des paramètres.  
+Les paramètres du formulaire sont envoyés au programme dans le même ordre qu'ils apparaissent dans le formulaire. Ceci a été possible car Javascript et MongoDB gardent l'ordre des éléments dans leurs tableaux. Un tableau d'objet comportant les labels et les fonctions aura alors toujours le même ordre.
+
+- **Henrik Akesson et Léonard Berney**  
+Création du scheduler et de la collection `Progress` premettant de gérer les paramètres déjà calculé ou à calculer.
+L'une des difficultés était de savoir quand est-ce que le WebWorker a réelement terminé de faire les calculs. Pour ce faire, le protocole de communication entre le WebWorker et Meteor a été amélioré. Désormais, une clé a été ajoutée afin de savoir si c'est une valeur à stocker qui est envoyée ou l'indication de fin de programme.
+
+#### Effort effectué
+
+- Sacha: 5h
+- Fabien: 4h
+- Léonard: 5h
+- Henrik: 5h
+
+#### Effort prévu
+
+Aucune modification n'est à apporter.
+
 Itération 6
 ------------
 
