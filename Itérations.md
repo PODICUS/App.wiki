@@ -397,16 +397,15 @@ Itération 6
 
 ### Objectifs
 
-- Intégration du système de compte et droits sur les pages. Coder des modèles de programme réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.)
-
-- Créer des programmes réutilisables et permettant de tester les limites du système.
-- Un programme calculant une fractale est intéressant dans la mesure où il permettra de tester la capacité du système à traiter une grande quantité de données. De plus il est intéressant d'avoir un résultat visuel.
-- Créer les nouvelles entrées dans la base de donnée
-- Possibilité de voir les comptes utilisateurs, modifier leurs droits
+- Intégration du système de compte et droits sur les pages.
+- Possibilité de voir les comptes utilisateurs des organisations, de modifier leurs droits (ajouter ou retirer).
+- Coder des modèles de programme réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.). À terminer à l'itération 7.
+- Un programme calculant une fractale est intéressant dans la mesure où il permettra de tester la capacité du système à traiter une grande quantité de données. De plus il est intéressant d'avoir un résultat visuel. À terminer à l'itération 7.
+- Possibilité d'ajouter de la redondance dans les calculs pour chaque projet.
 
 #### Durée
 
-Une semaine pour la partie web, deux semaines pour les programmes
+Une semaine pour la partie web, deux semaines pour les programmes.
 
 #### Dates de début et de fin
 
@@ -414,12 +413,12 @@ Du 27 mai au 3 juin 201
 
 #### Partage du travail entre les membres du groupe
 
-Sacha: Création du modèle dans la base de donnée
-Fabien: Création de l'interface (basic) pour interfacer avec la base de donnée
+Sacha: Redondance dans les calculs
+Fabien: Intégration du système de compte et droits sur les pages
 Henrik: Création du programme de minage bitcoin
 Leonard: Création du programme fractal
 
-#### Effort escompté  
+#### Effort escompté
 
 - Sacha: 4h
 - Fabien: 4h
@@ -432,14 +431,13 @@ Itération 7
 
 - Objectif général (résumé) en une phrase
 
-  - Outils d'administrations (tous les droits sur le site web) et coder des modèles de programmes réutilisables et paramétriques (bis). Création d'une API basique implémentant quelques fonctions nécessaires en WebGL.
+  - Outils d'administrations (tous les droits sur le site web), coder des modèles de programmes réutilisables et paramétriques (bis).
 
 - Objectifs détaillés à classer dans l’une ou l’autre parmi 3 catégories  
 
-  - Créer des programmes réutilisables comme Monte Carlo, minage de bitcoins etc.
+  - Coder des modèles de programme réutilisables et paramétriques (BitCoin, Monte-Carlo, etc.).
   - Créer une nouvelle vue pour afficher l'administration
   - Possibilité de voir les gens connecté en live, modifier, bannir des comptes etc.
-
 
 #### Durée
 
@@ -451,7 +449,7 @@ Du 3 juin au 10 juin 2015
 
 #### Partage du travail entre les membres du groupe
 
-- Sacha & Fabien: Création de l'interface admin
+- Sacha & Fabien: Création de l'interface admin, tests, finissions, docs
 - Henrik: Création du programme de minage bitcoin
 - Leonard: Création du programme monte carlo et autre cas
 
