@@ -430,6 +430,10 @@ Leonard: Création du programme fractal
 
 Ajout de la redondance dans les calculs. Désormais, plusieurs clients feront le même calcul et les stockent dans la base de données sous différentes entrées.
 
+Création du système de compte. Un système de compte a été créé. Chaque compte a un nom d'utilisateur, une adresse email, et un mot de passe. Une fois connecté, l'utilisateur peut créer une organisation et/ou être ajouté dans une organisation.
+
+Gestion des membres d'organisations. Les organisations peuvent autant de membres qu'elle le souhaite. Tous les membres ont les mêmes droits sur les projets et sur la gestion d'accès à l'organisation. 
+
 #### Révision des itérations suivantes
 
 Les différents résultats obtenus issus de la redondance doivent pouvoir être comparé de manière simple. C'est-à-dire que l'interface de projet doit permettre de configurer un traitement sur les résultats.
@@ -438,7 +442,9 @@ Les différents résultats obtenus issus de la redondance doivent pouvoir être 
 
 - **Sacha Bron**  
 Création des formulaires de création de compte et connexion. Gestions des utilisateurs du site web.  
-Les informations sont stockées dans une nouvelle collection MongoDB prévu à cet effet. L'ID des membres et aussi récupérer afin de pouvoir le stocker dans d'autres tables (par exemple: `Organisations.members`).
+Les informations sont stockées dans une nouvelle collection MongoDB prévu à cet effet. L'ID des membres et aussi récupérer afin de pouvoir le stocker dans d'autres tables (par exemple: `Organisations.members`).  
+  
+Le système de redondance a aussi été mis en place afin de permettre aux membres des projets de choisir si les calculs doivent être effectué plusieurs fois. Pour cela, le système d'état du scheduler a dû être légèrement modifié.
 
 - **Fabien Salathe**  
 Création de la page de gestion des organisations permettant d'ajouter ou retirer des membres.  
