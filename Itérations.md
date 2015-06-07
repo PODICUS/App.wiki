@@ -423,6 +423,7 @@ Leonard: Création du programme fractal
 - Sacha: 4h
 - Fabien: 4h
 - Léonard et Henrik: 8h
+
 ### Bilan de l’itération
 
 #### Degré d’avancement
