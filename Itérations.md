@@ -423,6 +423,38 @@ Leonard: Création du programme fractal
 - Sacha: 4h
 - Fabien: 4h
 - Léonard et Henrik: 8h
+### Bilan de l’itération
+
+#### Degré d’avancement
+
+Ajout de la redondance dans les calculs. Désormais, plusieurs clients feront le même calcul et les stockent dans la base de données sous différentes entrées.
+
+#### Révision des itérations suivantes
+
+Les différents résultats obtenus issus de la redondance doivent pouvoir être comparé de manière simple. C'est-à-dire que l'interface de projet doit permettre de configurer un traitement sur les résultats.
+
+#### Travail accompli
+
+- **Sacha Bron**  
+Création des formulaires de création de compte et connexion. Gestions des utilisateurs du site web.  
+Les informations sont stockées dans une nouvelle collection MongoDB prévu à cet effet. L'ID des membres et aussi récupérer afin de pouvoir le stocker dans d'autres tables (par exemple: `Organisations.members`).
+
+- **Fabien Salathe**  
+Création de la page de gestion des organisations permettant d'ajouter ou retirer des membres.  
+N'importe quel utilisateur connecté et faisant partie d'une organisation peut ajouter ou retirer des membres à ladite organisation. En outre, il ne peut se retirer lui-même pour éviter d'avoir des organisations vides de membres.
+
+- **Henrik Akesson et Léonard Berney**  
+Création de différents programmes permettant de tester le système en profondeur.
+
+#### Effort effectué
+
+- Sacha: 4h
+- Fabien: 5h
+- Léonard et Henrik: 6h
+
+#### Effort prévu
+
+Aucune modification n'est à apporter.
 
 Itération 7
 ------------
