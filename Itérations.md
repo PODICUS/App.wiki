@@ -496,3 +496,10 @@ Du 3 juin au 10 juin 2015
 - Sacha: 9h
 - Fabien: 9h
 - Léonard et Henrik: 10h
+
+
+### Bilan de l’itération
+
+#### Degré d’avancement
+
+L'interface administrateur a été mise en place et permet d'administrer les organisations et leurs membres. Un programme de recherche de nombres amis a été créé afin d'avoir une démonstration concrète de ce à quoi pourrait servir le projet. 
